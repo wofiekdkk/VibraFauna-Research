@@ -1,0 +1,86 @@
+{
+  "accuracy": 0.7025641025641025,
+  "balanced_accuracy": 0.7186353488763926,
+  "macro_precision": 0.738131504925921,
+  "macro_recall": 0.7186353488763926,
+  "macro_f1": 0.7093241098643926,
+  "test_loss": 0.8643557242858104,
+  "confusion_matrix": [
+    [
+      21,
+      2,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      5,
+      27,
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      19,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      22,
+      3,
+      1,
+      4
+    ],
+    [
+      4,
+      9,
+      1,
+      0,
+      19,
+      1,
+      0
+    ],
+    [
+      1,
+      5,
+      0,
+      3,
+      0,
+      10,
+      0
+    ],
+    [
+      0,
+      0,
+      3,
+      13,
+      0,
+      0,
+      19
+    ]
+  ],
+  "classes": [
+    "HOMINIDAE",
+    "ELEPHANTIDAE",
+    "SUIDAE",
+    "BOVIDAE",
+    "GIRAFFIDAE",
+    "EQUIDAE",
+    "NUMIDIDAE"
+  ],
+  "checkpoint": "D:\\VibraFauna\\models\\multimodal_fusion\\fusion_v11_best.pth",
+  "seismic_baseline": 0.4097,
+  "vision_baseline": 0.7854,
+  "note": "Stage-1 multimodal fusion with frozen encoders."
+}

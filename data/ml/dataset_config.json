@@ -1,0 +1,15 @@
+{
+  "classes": [
+    "cow",
+    "wild_boar",
+    "human",
+    "deer"
+  ],
+  "recordings_per_class": 5,
+  "train_recordings_per_class": 3,
+  "val_recordings_per_class": 1,
+  "test_recordings_per_class": 1,
+  "window_seconds": 2.0,
+  "hop_seconds": 1.0,
+  "note": "Split is by recording to avoid temporal-window leakage."
+}

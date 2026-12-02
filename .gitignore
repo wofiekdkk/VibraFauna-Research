@@ -1,0 +1,80 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+node_modules/
+.next/
+.env
+.env.*
+!.env.example
+data/real/SeisSavanna/
+**/chunks_clean/
+**/spectrograms/
+*.log
+.DS_Store
+
+# Large research datasets
+data/real/SeisSavanna*/
+SeisSavanna/data_scripts/inputs/
+
+# Old simulator backups
+demo_BACKUP_*/
+demo_BEFORE_RESTORE_*/
+demo_OUR_OLD_VERSION/
+
+# Generated archives
+*.zip
+
+# Runtime files
+*.log
+.DS_Store
+
+# Python environments and caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Node dependencies and builds
+node_modules/
+.next/
+dist/
+build/
+coverage/
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Raw research datasets and large data archives
+data/real/SeisSavanna/
+SeisSavanna/data_scripts/inputs/
+*.nc
+*.h5
+*.hdf5
+*.tfrecord
+*.tfrecords
+*.zip
+*.7z
+*.rar
+
+# Old simulator backups
+demo_BACKUP_*/
+demo_BEFORE_RESTORE_*/
+demo_OUR_OLD_VERSION/
+**/*BACKUP*/
+
+# Runtime and operating-system files
+*.log
+.DS_Store
+Thumbs.db
+
+# Excluded dataset repository
+SeisSavanna/
+
+# Backup files
+*.backup

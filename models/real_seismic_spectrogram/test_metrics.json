@@ -1,0 +1,84 @@
+{
+  "accuracy": 0.4307692307692308,
+  "balanced_accuracy": 0.44059360586339796,
+  "macro_precision": 0.5265532442485191,
+  "macro_recall": 0.44059360586339796,
+  "macro_f1": 0.40971604479413265,
+  "test_loss": 1.5879014229163146,
+  "confusion_matrix": [
+    [
+      9,
+      3,
+      3,
+      0,
+      1,
+      0,
+      8
+    ],
+    [
+      5,
+      15,
+      1,
+      0,
+      2,
+      2,
+      9
+    ],
+    [
+      1,
+      0,
+      15,
+      0,
+      0,
+      2,
+      1
+    ],
+    [
+      3,
+      0,
+      0,
+      3,
+      2,
+      5,
+      17
+    ],
+    [
+      6,
+      11,
+      2,
+      0,
+      12,
+      1,
+      2
+    ],
+    [
+      2,
+      7,
+      2,
+      0,
+      0,
+      7,
+      1
+    ],
+    [
+      1,
+      0,
+      11,
+      0,
+      0,
+      0,
+      23
+    ]
+  ],
+  "classes": [
+    "HOMINIDAE",
+    "ELEPHANTIDAE",
+    "SUIDAE",
+    "BOVIDAE",
+    "GIRAFFIDAE",
+    "EQUIDAE",
+    "NUMIDIDAE"
+  ],
+  "checkpoint": "D:\\VibraFauna\\models\\real_seismic_spectrogram\\spectrogram_cnn_v09_best.pth",
+  "note": "Real SeisSavanna seismic-only spectrogram baseline."
+}

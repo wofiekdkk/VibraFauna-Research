@@ -1,0 +1,84 @@
+{
+  "accuracy": 0.7692307692307693,
+  "balanced_accuracy": 0.7987179082159178,
+  "macro_precision": 0.8163242867885596,
+  "macro_recall": 0.7987179082159178,
+  "macro_f1": 0.7853504293175767,
+  "test_loss": 0.8086585729550093,
+  "confusion_matrix": [
+    [
+      21,
+      0,
+      0,
+      2,
+      0,
+      1,
+      0
+    ],
+    [
+      2,
+      29,
+      0,
+      2,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      19,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      26,
+      0,
+      0,
+      3
+    ],
+    [
+      0,
+      3,
+      0,
+      3,
+      19,
+      8,
+      1
+    ],
+    [
+      0,
+      2,
+      0,
+      0,
+      0,
+      17,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      16,
+      0,
+      0,
+      19
+    ]
+  ],
+  "classes": [
+    "HOMINIDAE",
+    "ELEPHANTIDAE",
+    "SUIDAE",
+    "BOVIDAE",
+    "GIRAFFIDAE",
+    "EQUIDAE",
+    "NUMIDIDAE"
+  ],
+  "checkpoint": "D:\\VibraFauna\\models\\real_vision\\vision_cnn_v10_best.pth",
+  "note": "Real SeisSavanna vision-only baseline using paired 128x128 RGB images."
+}

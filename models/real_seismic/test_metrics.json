@@ -1,0 +1,85 @@
+{
+  "device": "cuda",
+  "test_loss": 4.421435323739663,
+  "accuracy": 0.29743589743589743,
+  "balanced_accuracy": 0.2775341715633622,
+  "macro_precision": 0.38703925910849585,
+  "macro_recall": 0.2775341715633622,
+  "macro_f1": 0.25584350097219427,
+  "confusion_matrix": [
+    [
+      8,
+      0,
+      0,
+      2,
+      0,
+      0,
+      14
+    ],
+    [
+      2,
+      8,
+      0,
+      0,
+      1,
+      0,
+      23
+    ],
+    [
+      12,
+      3,
+      4,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      4,
+      0,
+      0,
+      16,
+      0,
+      0,
+      10
+    ],
+    [
+      8,
+      4,
+      0,
+      3,
+      2,
+      0,
+      17
+    ],
+    [
+      7,
+      0,
+      2,
+      1,
+      0,
+      0,
+      9
+    ],
+    [
+      0,
+      0,
+      0,
+      15,
+      0,
+      0,
+      20
+    ]
+  ],
+  "classes": [
+    "HOMINIDAE",
+    "ELEPHANTIDAE",
+    "SUIDAE",
+    "BOVIDAE",
+    "GIRAFFIDAE",
+    "EQUIDAE",
+    "NUMIDIDAE"
+  ],
+  "checkpoint": "D:\\VibraFauna\\models\\real_seismic\\seismic_cnn_v08_best.pth",
+  "note": "Real SeisSavanna seismic-only baseline; 7-class balanced subset."
+}

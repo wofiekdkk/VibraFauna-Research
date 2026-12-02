@@ -1,0 +1,372 @@
+{
+  "checkpoint": "D:\\VibraFauna\\models\\multimodal_fusion_v13\\fusion_v13_finetuned_residual_best.pth",
+  "conditions": {
+    "normal": {
+      "n": 195,
+      "accuracy": 0.7538461538461538,
+      "balanced_accuracy": 0.7924111749963144,
+      "macro_precision": 0.8037295134856111,
+      "macro_recall": 0.7924111749963144,
+      "macro_f1": 0.7698917482297286,
+      "confusion_matrix": [
+        [
+          23,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          21,
+          0,
+          0,
+          10,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          19,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          24,
+          5,
+          1,
+          0
+        ],
+        [
+          2,
+          3,
+          1,
+          0,
+          28,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          18,
+          0
+        ],
+        [
+          0,
+          0,
+          4,
+          16,
+          1,
+          0,
+          14
+        ]
+      ],
+      "mean_seismic_gate": 0.999890923500061,
+      "mean_vision_gate": 0.00010907999239861965,
+      "classes": [
+        "HOMINIDAE",
+        "ELEPHANTIDAE",
+        "SUIDAE",
+        "BOVIDAE",
+        "GIRAFFIDAE",
+        "EQUIDAE",
+        "NUMIDIDAE"
+      ],
+      "distance_bins": {
+        "11-50m": {
+          "n": 52,
+          "accuracy": 0.8076923076923077,
+          "balanced_accuracy": 0.8088869463869464,
+          "macro_precision": 0.7076479076479077,
+          "macro_recall": 0.6933316683316683,
+          "macro_f1": 0.694612950075135,
+          "mean_seismic_gate": 0.999875009059906,
+          "mean_vision_gate": 0.00012501668243203312,
+          "distance_min_m": 16.00770378112793,
+          "distance_max_m": 49.858985900878906
+        },
+        ">50-100m": {
+          "n": 109,
+          "accuracy": 0.7339449541284404,
+          "balanced_accuracy": 0.8146258503401361,
+          "macro_precision": 0.802579365079365,
+          "macro_recall": 0.8146258503401361,
+          "macro_f1": 0.7613176536764577,
+          "mean_seismic_gate": 0.9998888969421387,
+          "mean_vision_gate": 0.0001110452794819139,
+          "distance_min_m": 51.933143615722656,
+          "distance_max_m": 97.7297134399414
+        },
+        ">100-150m": {
+          "n": 34,
+          "accuracy": 0.7352941176470589,
+          "balanced_accuracy": 0.7272727272727273,
+          "macro_precision": 0.4642857142857143,
+          "macro_recall": 0.5194805194805194,
+          "macro_f1": 0.4716553287981859,
+          "mean_seismic_gate": 0.9999215602874756,
+          "mean_vision_gate": 7.840569742256775e-05,
+          "distance_min_m": 100.71783447265625,
+          "distance_max_m": 147.84390258789062
+        }
+      }
+    },
+    "seismic_only": {
+      "n": 195,
+      "accuracy": 0.30256410256410254,
+      "balanced_accuracy": 0.29040247678018577,
+      "macro_precision": 0.26447663302184926,
+      "macro_recall": 0.29040247678018577,
+      "macro_f1": 0.24436996243718934,
+      "confusion_matrix": [
+        [
+          4,
+          4,
+          0,
+          1,
+          12,
+          0,
+          3
+        ],
+        [
+          2,
+          2,
+          1,
+          1,
+          27,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          7,
+          0,
+          10,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          16,
+          9,
+          5,
+          0
+        ],
+        [
+          0,
+          2,
+          2,
+          1,
+          29,
+          0,
+          0
+        ],
+        [
+          0,
+          6,
+          0,
+          3,
+          9,
+          1,
+          0
+        ],
+        [
+          4,
+          0,
+          5,
+          11,
+          13,
+          2,
+          0
+        ]
+      ],
+      "mean_seismic_gate": 0.9824390411376953,
+      "mean_vision_gate": 0.017560968175530434,
+      "classes": [
+        "HOMINIDAE",
+        "ELEPHANTIDAE",
+        "SUIDAE",
+        "BOVIDAE",
+        "GIRAFFIDAE",
+        "EQUIDAE",
+        "NUMIDIDAE"
+      ],
+      "distance_bins": {
+        "11-50m": {
+          "n": 52,
+          "accuracy": 0.3076923076923077,
+          "balanced_accuracy": 0.2770104895104895,
+          "macro_precision": 0.17448979591836733,
+          "macro_recall": 0.23743756243756242,
+          "macro_f1": 0.18791878852854463,
+          "mean_seismic_gate": 0.9834506511688232,
+          "mean_vision_gate": 0.016549337655305862,
+          "distance_min_m": 16.00770378112793,
+          "distance_max_m": 49.858985900878906
+        },
+        ">50-100m": {
+          "n": 109,
+          "accuracy": 0.3302752293577982,
+          "balanced_accuracy": 0.32031865377730034,
+          "macro_precision": 0.3550307219662058,
+          "macro_recall": 0.32031865377730034,
+          "macro_f1": 0.2680282107526689,
+          "mean_seismic_gate": 0.9828202724456787,
+          "mean_vision_gate": 0.017179742455482483,
+          "distance_min_m": 51.933143615722656,
+          "distance_max_m": 97.7297134399414
+        },
+        ">100-150m": {
+          "n": 34,
+          "accuracy": 0.20588235294117646,
+          "balanced_accuracy": 0.20476190476190476,
+          "macro_precision": 0.11654135338345864,
+          "macro_recall": 0.14625850340136054,
+          "macro_f1": 0.10164835164835165,
+          "mean_seismic_gate": 0.9796696901321411,
+          "mean_vision_gate": 0.02033032663166523,
+          "distance_min_m": 100.71783447265625,
+          "distance_max_m": 147.84390258789062
+        }
+      }
+    },
+    "vision_only": {
+      "n": 195,
+      "accuracy": 0.7384615384615385,
+      "balanced_accuracy": 0.7808823529411766,
+      "macro_precision": 0.7566436442486861,
+      "macro_recall": 0.7808823529411766,
+      "macro_f1": 0.7485906109688828,
+      "confusion_matrix": [
+        [
+          23,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          3,
+          28,
+          0,
+          2,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          19,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          20,
+          5,
+          1,
+          3
+        ],
+        [
+          2,
+          4,
+          0,
+          1,
+          21,
+          6,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          19,
+          0
+        ],
+        [
+          0,
+          0,
+          5,
+          16,
+          0,
+          0,
+          14
+        ]
+      ],
+      "mean_seismic_gate": 0.9943455457687378,
+      "mean_vision_gate": 0.005654442589730024,
+      "classes": [
+        "HOMINIDAE",
+        "ELEPHANTIDAE",
+        "SUIDAE",
+        "BOVIDAE",
+        "GIRAFFIDAE",
+        "EQUIDAE",
+        "NUMIDIDAE"
+      ],
+      "distance_bins": {
+        "11-50m": {
+          "n": 52,
+          "accuracy": 0.7307692307692307,
+          "balanced_accuracy": 0.7634615384615385,
+          "macro_precision": 0.6573773448773449,
+          "macro_recall": 0.6543956043956045,
+          "macro_f1": 0.613662982471032,
+          "mean_seismic_gate": 0.9925811290740967,
+          "mean_vision_gate": 0.0074187638238072395,
+          "distance_min_m": 16.00770378112793,
+          "distance_max_m": 49.858985900878906
+        },
+        ">50-100m": {
+          "n": 109,
+          "accuracy": 0.7339449541284404,
+          "balanced_accuracy": 0.8217687074829932,
+          "macro_precision": 0.7743197278911564,
+          "macro_recall": 0.8217687074829932,
+          "macro_f1": 0.7607128576140522,
+          "mean_seismic_gate": 0.9943189024925232,
+          "mean_vision_gate": 0.005681135691702366,
+          "distance_min_m": 51.933143615722656,
+          "distance_max_m": 97.7297134399414
+        },
+        ">100-150m": {
+          "n": 34,
+          "accuracy": 0.7647058823529411,
+          "balanced_accuracy": 0.7454545454545455,
+          "macro_precision": 0.4642857142857143,
+          "macro_recall": 0.5324675324675325,
+          "macro_f1": 0.4827067669172932,
+          "mean_seismic_gate": 0.9971294403076172,
+          "mean_vision_gate": 0.0028704944998025894,
+          "distance_min_m": 100.71783447265625,
+          "distance_max_m": 147.84390258789062
+        }
+      }
+    }
+  },
+  "interpretation_note": "normal uses both modalities; seismic_only zeroes the vision feature before fusion; vision_only zeroes the seismic feature."
+}

@@ -1,0 +1,40 @@
+{
+  "repetition": 1,
+  "split": {
+    "score": 2.6260803171497598,
+    "sgkf_seed": 1802645916,
+    "test_fold": 0,
+    "val_fold": 1,
+    "train_size": 786,
+    "val_size": 163,
+    "test_size": 199
+  },
+  "best_val_macro_f1": 0.928955013138731,
+  "checkpoint": "D:\\VibraFauna\\models\\v15_balanced_robustness\\v16_rep_01_best.pth",
+  "multimodal": {
+    "n": 199,
+    "accuracy": 0.9698492462311558,
+    "balanced_accuracy": 0.9594928880643165,
+    "macro_precision": 0.9771765601498897,
+    "macro_recall": 0.9594928880643165,
+    "macro_f1": 0.9655558944049177
+  },
+  "seismic_only": {
+    "n": 199,
+    "accuracy": 0.7738693467336684,
+    "balanced_accuracy": 0.7499466871388053,
+    "macro_precision": 0.8113934288746318,
+    "macro_recall": 0.7499466871388053,
+    "macro_f1": 0.7526896901235958
+  },
+  "vision_only": {
+    "n": 199,
+    "accuracy": 0.8442211055276382,
+    "balanced_accuracy": 0.8605347033918462,
+    "macro_precision": 0.8930543141069458,
+    "macro_recall": 0.8605347033918462,
+    "macro_f1": 0.8541994842533926
+  },
+  "gain_vs_vision_f1": 0.11135641015152509,
+  "gain_vs_seismic_f1": 0.21286620428132197
+}

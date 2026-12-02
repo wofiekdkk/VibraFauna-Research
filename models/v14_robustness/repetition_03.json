@@ -1,0 +1,56 @@
+{
+  "repetition": 3,
+  "seed": 47,
+  "test_fold": 3,
+  "val_fold": 4,
+  "sizes": {
+    "train": 721,
+    "val": 196,
+    "test": 231
+  },
+  "best_val_macro_f1": 0.8935120757474745,
+  "normal": {
+    "n": 231,
+    "accuracy": 0.9134199134199135,
+    "balanced_accuracy": 0.9177521008403362,
+    "macro_precision": 0.9143560432243331,
+    "macro_recall": 0.9177521008403362,
+    "macro_f1": 0.912687171809898
+  },
+  "vision_ablation": {
+    "n": 231,
+    "accuracy": 0.6666666666666666,
+    "balanced_accuracy": 0.6585989404250664,
+    "macro_precision": 0.7614972019850069,
+    "macro_recall": 0.6585989404250664,
+    "macro_f1": 0.6172804588824257
+  },
+  "fusion_gain_over_vision_ablation_f1": 0.29540671292747234,
+  "train_classes": {
+    "HOMINIDAE": 117,
+    "ELEPHANTIDAE": 90,
+    "SUIDAE": 106,
+    "BOVIDAE": 102,
+    "GIRAFFIDAE": 103,
+    "EQUIDAE": 98,
+    "NUMIDIDAE": 105
+  },
+  "val_classes": {
+    "HOMINIDAE": 23,
+    "ELEPHANTIDAE": 39,
+    "SUIDAE": 27,
+    "BOVIDAE": 14,
+    "GIRAFFIDAE": 27,
+    "EQUIDAE": 26,
+    "NUMIDIDAE": 40
+  },
+  "test_classes": {
+    "HOMINIDAE": 24,
+    "ELEPHANTIDAE": 35,
+    "SUIDAE": 31,
+    "BOVIDAE": 48,
+    "GIRAFFIDAE": 34,
+    "EQUIDAE": 40,
+    "NUMIDIDAE": 19
+  }
+}

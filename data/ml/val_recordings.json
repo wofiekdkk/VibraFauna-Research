@@ -1,0 +1,18 @@
+[
+  {
+    "path": "D:\\VibraFauna\\data\\simulated\\wild_boar_05.npz",
+    "label": "wild_boar"
+  },
+  {
+    "path": "D:\\VibraFauna\\data\\simulated\\deer_05.npz",
+    "label": "deer"
+  },
+  {
+    "path": "D:\\VibraFauna\\data\\simulated\\cow_05.npz",
+    "label": "cow"
+  },
+  {
+    "path": "D:\\VibraFauna\\data\\simulated\\human_01.npz",
+    "label": "human"
+  }
+]

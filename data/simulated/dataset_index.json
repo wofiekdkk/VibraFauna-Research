@@ -1,0 +1,202 @@
+[
+  {
+    "file": "cow_01.npz",
+    "animal": "cow",
+    "sampling_rate_hz": 1000.0,
+    "duration_seconds": 20.0,
+    "distance_m": 16.385514205705597,
+    "surface_factor": 0.8192961587214493,
+    "num_steps": 24,
+    "synthetic_only": true
+  },
+  {
+    "file": "cow_02.npz",
+    "animal": "cow",
+    "sampling_rate_hz": 1000.0,
+    "duration_seconds": 20.0,
+    "distance_m": 3.5417178187232876,
+    "surface_factor": 0.7999894060450423,
+    "num_steps": 25,
+    "synthetic_only": true
+  },
+  {
+    "file": "cow_03.npz",
+    "animal": "cow",
+    "sampling_rate_hz": 1000.0,
+    "duration_seconds": 20.0,
+    "distance_m": 16.979518207689736,
+    "surface_factor": 0.8081501478505474,
+    "num_steps": 25,
+    "synthetic_only": true
+  },
+  {
+    "file": "cow_04.npz",
+    "animal": "cow",
+    "sampling_rate_hz": 1000.0,
+    "duration_seconds": 20.0,
+    "distance_m": 7.8692335223302035,
+    "surface_factor": 0.7520272162158029,
+    "num_steps": 24,
+    "synthetic_only": true
+  },
+  {
+    "file": "cow_05.npz",
+    "animal": "cow",
+    "sampling_rate_hz": 1000.0,
+    "duration_seconds": 20.0,
+    "distance_m": 11.331010003964092,
+    "surface_factor": 0.7240950884677645,
+    "num_steps": 25,
+    "synthetic_only": true
+  },
+  {
+    "file": "wild_boar_01.npz",
+    "animal": "wild_boar",
+    "sampling_rate_hz": 1000.0,
+    "duration_seconds": 20.0,
+    "distance_m": 8.501497718951683,
+    "surface_factor": 0.8981134344378087,
+    "num_steps": 43,
+    "synthetic_only": true
+  },
+  {
+    "file": "wild_boar_02.npz",
+    "animal": "wild_boar",
+    "sampling_rate_hz": 1000.0,
+    "duration_seconds": 20.0,
+    "distance_m": 3.526769321855412,
+    "surface_factor": 0.8928393233385092,
+    "num_steps": 44,
+    "synthetic_only": true
+  },
+  {
+    "file": "wild_boar_03.npz",
+    "animal": "wild_boar",
+    "sampling_rate_hz": 1000.0,
+    "duration_seconds": 20.0,
+    "distance_m": 16.726338087381443,
+    "surface_factor": 0.9488683556950258,
+    "num_steps": 43,
+    "synthetic_only": true
+  },
+  {
+    "file": "wild_boar_04.npz",
+    "animal": "wild_boar",
+    "sampling_rate_hz": 1000.0,
+    "duration_seconds": 20.0,
+    "distance_m": 4.9513940071907765,
+    "surface_factor": 0.7131214030391385,
+    "num_steps": 42,
+    "synthetic_only": true
+  },
+  {
+    "file": "wild_boar_05.npz",
+    "animal": "wild_boar",
+    "sampling_rate_hz": 1000.0,
+    "duration_seconds": 20.0,
+    "distance_m": 4.3676965857819,
+    "surface_factor": 0.9265523345321404,
+    "num_steps": 46,
+    "synthetic_only": true
+  },
+  {
+    "file": "human_01.npz",
+    "animal": "human",
+    "sampling_rate_hz": 1000.0,
+    "duration_seconds": 20.0,
+    "distance_m": 8.078288675111926,
+    "surface_factor": 0.7114675641082853,
+    "num_steps": 33,
+    "synthetic_only": true
+  },
+  {
+    "file": "human_02.npz",
+    "animal": "human",
+    "sampling_rate_hz": 1000.0,
+    "duration_seconds": 20.0,
+    "distance_m": 5.145578049906089,
+    "surface_factor": 0.8704724223337211,
+    "num_steps": 32,
+    "synthetic_only": true
+  },
+  {
+    "file": "human_03.npz",
+    "animal": "human",
+    "sampling_rate_hz": 1000.0,
+    "duration_seconds": 20.0,
+    "distance_m": 4.481255798884304,
+    "surface_factor": 0.8620842220571552,
+    "num_steps": 33,
+    "synthetic_only": true
+  },
+  {
+    "file": "human_04.npz",
+    "animal": "human",
+    "sampling_rate_hz": 1000.0,
+    "duration_seconds": 20.0,
+    "distance_m": 9.594080861965802,
+    "surface_factor": 0.8072002472823865,
+    "num_steps": 34,
+    "synthetic_only": true
+  },
+  {
+    "file": "human_05.npz",
+    "animal": "human",
+    "sampling_rate_hz": 1000.0,
+    "duration_seconds": 20.0,
+    "distance_m": 13.180661952015662,
+    "surface_factor": 0.8769944108865004,
+    "num_steps": 34,
+    "synthetic_only": true
+  },
+  {
+    "file": "deer_01.npz",
+    "animal": "deer",
+    "sampling_rate_hz": 1000.0,
+    "duration_seconds": 20.0,
+    "distance_m": 11.111166834010106,
+    "surface_factor": 0.7735301378956912,
+    "num_steps": 53,
+    "synthetic_only": true
+  },
+  {
+    "file": "deer_02.npz",
+    "animal": "deer",
+    "sampling_rate_hz": 1000.0,
+    "duration_seconds": 20.0,
+    "distance_m": 7.638652684994933,
+    "surface_factor": 0.705356222604819,
+    "num_steps": 53,
+    "synthetic_only": true
+  },
+  {
+    "file": "deer_03.npz",
+    "animal": "deer",
+    "sampling_rate_hz": 1000.0,
+    "duration_seconds": 20.0,
+    "distance_m": 5.052011792510176,
+    "surface_factor": 0.7968902307321519,
+    "num_steps": 53,
+    "synthetic_only": true
+  },
+  {
+    "file": "deer_04.npz",
+    "animal": "deer",
+    "sampling_rate_hz": 1000.0,
+    "duration_seconds": 20.0,
+    "distance_m": 17.008090540014898,
+    "surface_factor": 0.8668829254729693,
+    "num_steps": 49,
+    "synthetic_only": true
+  },
+  {
+    "file": "deer_05.npz",
+    "animal": "deer",
+    "sampling_rate_hz": 1000.0,
+    "duration_seconds": 20.0,
+    "distance_m": 8.97772740684377,
+    "surface_factor": 0.8010034197159602,
+    "num_steps": 51,
+    "synthetic_only": true
+  }
+]

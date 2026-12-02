@@ -1,0 +1,166 @@
+{
+  "n": 195,
+  "accuracy": 0.7538461538461538,
+  "balanced_accuracy": 0.7924111749963144,
+  "macro_precision": 0.8037295134856111,
+  "macro_recall": 0.7924111749963144,
+  "macro_f1": 0.7698917482297286,
+  "present_classes": [
+    "HOMINIDAE",
+    "ELEPHANTIDAE",
+    "SUIDAE",
+    "BOVIDAE",
+    "GIRAFFIDAE",
+    "EQUIDAE",
+    "NUMIDIDAE"
+  ],
+  "test_loss": 0.9040813641670423,
+  "classes": [
+    "HOMINIDAE",
+    "ELEPHANTIDAE",
+    "SUIDAE",
+    "BOVIDAE",
+    "GIRAFFIDAE",
+    "EQUIDAE",
+    "NUMIDIDAE"
+  ],
+  "confusion_matrix": [
+    [
+      23,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      2,
+      21,
+      0,
+      0,
+      10,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      19,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      24,
+      5,
+      1,
+      0
+    ],
+    [
+      2,
+      3,
+      1,
+      0,
+      28,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      1,
+      18,
+      0
+    ],
+    [
+      0,
+      0,
+      4,
+      16,
+      1,
+      0,
+      14
+    ]
+  ],
+  "checkpoint": "D:\\VibraFauna\\models\\multimodal_fusion_v13\\fusion_v13_finetuned_residual_best.pth",
+  "fusion_type": "finetuned_adaptive_gated_residual",
+  "frozen_encoders": false,
+  "overall_mean_seismic_gate": 0.9998908638954163,
+  "overall_mean_vision_gate": 0.00010908002150245011,
+  "distance_bins": {
+    "11-50m": {
+      "n": 52,
+      "accuracy": 0.8076923076923077,
+      "balanced_accuracy": 0.8088869463869464,
+      "macro_precision": 0.8255892255892258,
+      "macro_recall": 0.8088869463869464,
+      "macro_f1": 0.8103817750876575,
+      "present_classes": [
+        "HOMINIDAE",
+        "ELEPHANTIDAE",
+        "BOVIDAE",
+        "GIRAFFIDAE",
+        "EQUIDAE",
+        "NUMIDIDAE"
+      ],
+      "distance_min_m": 16.00770378112793,
+      "distance_max_m": 49.858985900878906,
+      "mean_seismic_gate": 0.999875009059906,
+      "mean_vision_gate": 0.00012501669698394835
+    },
+    ">50-100m": {
+      "n": 109,
+      "accuracy": 0.7339449541284404,
+      "balanced_accuracy": 0.8146258503401361,
+      "macro_precision": 0.802579365079365,
+      "macro_recall": 0.8146258503401361,
+      "macro_f1": 0.7613176536764577,
+      "present_classes": [
+        "HOMINIDAE",
+        "ELEPHANTIDAE",
+        "SUIDAE",
+        "BOVIDAE",
+        "GIRAFFIDAE",
+        "EQUIDAE",
+        "NUMIDIDAE"
+      ],
+      "distance_min_m": 51.933143615722656,
+      "distance_max_m": 97.7297134399414,
+      "mean_seismic_gate": 0.9998887777328491,
+      "mean_vision_gate": 0.00011104530130978674
+    },
+    ">100-150m": {
+      "n": 34,
+      "accuracy": 0.7352941176470589,
+      "balanced_accuracy": 0.7272727272727273,
+      "macro_precision": 0.65,
+      "macro_recall": 0.7272727272727273,
+      "macro_f1": 0.6603174603174603,
+      "present_classes": [
+        "HOMINIDAE",
+        "ELEPHANTIDAE",
+        "BOVIDAE",
+        "GIRAFFIDAE",
+        "EQUIDAE"
+      ],
+      "distance_min_m": 100.71783447265625,
+      "distance_max_m": 147.84390258789062,
+      "mean_seismic_gate": 0.9999216794967651,
+      "mean_vision_gate": 7.840569014661014e-05
+    }
+  },
+  "baselines": {
+    "seismic_spectrogram_macro_f1": 0.4097,
+    "vision_only_macro_f1": 0.7854,
+    "v11_naive_fusion_macro_f1": 0.7093,
+    "v12_gated_fusion_macro_f1": 0.4592
+  },
+  "note": "v1.3 fine-tunes both encoders, uses adaptive softmax gating, and preserves a learned vision residual path. Distance bins use split metadata distance_m. Macro metrics in each bin average only classes present in that bin's ground truth to avoid sklearn warnings on absent classes."
+}

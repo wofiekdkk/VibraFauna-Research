@@ -1,0 +1,132 @@
+{
+  "n": 195,
+  "accuracy": 0.4461538461538462,
+  "balanced_accuracy": 0.4715175543901771,
+  "macro_precision": 0.480072485653881,
+  "macro_recall": 0.4715175543901771,
+  "macro_f1": 0.4591993314329691,
+  "test_loss": 1.6837760937519564,
+  "classes": [
+    "HOMINIDAE",
+    "ELEPHANTIDAE",
+    "SUIDAE",
+    "BOVIDAE",
+    "GIRAFFIDAE",
+    "EQUIDAE",
+    "NUMIDIDAE"
+  ],
+  "confusion_matrix": [
+    [
+      13,
+      6,
+      0,
+      0,
+      1,
+      0,
+      4
+    ],
+    [
+      11,
+      16,
+      0,
+      0,
+      2,
+      3,
+      2
+    ],
+    [
+      1,
+      0,
+      18,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      3,
+      0,
+      0,
+      9,
+      4,
+      8,
+      6
+    ],
+    [
+      7,
+      12,
+      1,
+      0,
+      13,
+      1,
+      0
+    ],
+    [
+      2,
+      8,
+      0,
+      2,
+      1,
+      6,
+      0
+    ],
+    [
+      6,
+      0,
+      3,
+      7,
+      0,
+      7,
+      12
+    ]
+  ],
+  "checkpoint": "D:\\VibraFauna\\models\\multimodal_fusion_v12\\fusion_v12_gated_best.pth",
+  "fusion_type": "adaptive_gated_softmax",
+  "frozen_encoders": true,
+  "overall_mean_seismic_gate": 0.9234777092933655,
+  "overall_mean_vision_gate": 0.07652213424444199,
+  "distance_bins": {
+    "11-50m": {
+      "n": 52,
+      "accuracy": 0.4230769230769231,
+      "balanced_accuracy": 0.3916416916416916,
+      "macro_precision": 0.36355311355311354,
+      "macro_recall": 0.3356928785500214,
+      "macro_f1": 0.33659827567390593,
+      "distance_min_m": 16.00770378112793,
+      "distance_max_m": 49.858985900878906,
+      "mean_seismic_gate": 0.9916258454322815,
+      "mean_vision_gate": 0.008374263532459736
+    },
+    ">50-100m": {
+      "n": 109,
+      "accuracy": 0.5596330275229358,
+      "balanced_accuracy": 0.5241138560687432,
+      "macro_precision": 0.559250910890672,
+      "macro_recall": 0.5241138560687432,
+      "macro_f1": 0.507532223415682,
+      "distance_min_m": 51.933143615722656,
+      "distance_max_m": 97.7297134399414,
+      "mean_seismic_gate": 0.8673600554466248,
+      "mean_vision_gate": 0.13264019787311554
+    },
+    ">100-150m": {
+      "n": 34,
+      "accuracy": 0.11764705882352941,
+      "balanced_accuracy": 0.09826839826839827,
+      "macro_precision": 0.061660561660561664,
+      "macro_recall": 0.07019171304885591,
+      "macro_f1": 0.06483516483516484,
+      "distance_min_m": 100.71783447265625,
+      "distance_max_m": 147.84390258789062,
+      "mean_seismic_gate": 0.9991595149040222,
+      "mean_vision_gate": 0.0008404269465245306
+    }
+  },
+  "baselines": {
+    "seismic_spectrogram_macro_f1": 0.4097,
+    "vision_only_macro_f1": 0.7854,
+    "v11_naive_fusion_macro_f1": 0.7093
+  },
+  "note": "v1.2 learns per-sample seismic/vision weights with a softmax gate; distance bins use the split metadata distance_m."
+}

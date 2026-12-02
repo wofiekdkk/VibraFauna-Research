@@ -1,0 +1,28 @@
+{
+  "repetitions": 3,
+  "normal_macro_f1_mean": 0.8822050005308135,
+  "normal_macro_f1_std": 0.053761086707122076,
+  "vision_ablation_macro_f1_mean": 0.5932315932525837,
+  "vision_ablation_macro_f1_std": 0.17436705650215964,
+  "fusion_gain_f1_mean": 0.2889734072782299,
+  "fusion_gain_f1_std": 0.12640805126152163,
+  "normal_f1_values": [
+    0.9137974751821046,
+    0.820130354600438,
+    0.912687171809898
+  ],
+  "vision_ablation_f1_values": [
+    0.7543259330755996,
+    0.4080883877997258,
+    0.6172804588824257
+  ],
+  "gain_values": [
+    0.15947154210650505,
+    0.41204196680071226,
+    0.29540671292747234
+  ],
+  "interpretation": "Positive fusion_gain_f1_mean means the multimodal model outperformed its matched vision-ablation on average across independent group-aware test splits.",
+  "paired_t_approx_95ci_low": -0.025066944310415618,
+  "paired_t_approx_95ci_high": 0.6030137588668754,
+  "ci_note": "Approximate paired t interval with df=2 for the 3-repetition preliminary study; treat as exploratory."
+}
